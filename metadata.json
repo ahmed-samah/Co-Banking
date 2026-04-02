@@ -1,0 +1,5 @@
+{
+  "name": "MMA Co-Banking",
+  "description": "A sophisticated front-end application for managing various accounting entries, including Fixed Deposits, OMO, and T-bills, with automated accrual and valuation calculations.",
+  "requestFramePermissions": []
+}
