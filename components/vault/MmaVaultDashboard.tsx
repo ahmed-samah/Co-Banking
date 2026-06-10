@@ -710,7 +710,7 @@ const MmaVaultDashboard: React.FC = () => {
                                 <button onClick={() => setTransactionType('Payout')} className={`py-12 rounded-[3rem] font-black uppercase text-[11px] tracking-[0.3em] border-4 transition-all ${transactionType === 'Payout' ? 'bg-rose-50 border-rose-200 text-rose-600' : 'bg-white border-slate-50 text-slate-300'}`}>Withdrawal</button>
                                 <button onClick={() => setTransactionType('Refill')} className={`py-12 rounded-[3rem] font-black uppercase text-[11px] tracking-[0.3em] border-4 transition-all ${transactionType === 'Refill' ? 'bg-emerald-50 border-emerald-200 text-emerald-600' : 'bg-white border-slate-50 text-slate-300'}`}>Deposit</button>
                             </div>
-                            <button onClick={executeCounterProcess} className="w-full py-9 bg-blue-600 text-white rounded-[3rem] font-black uppercase text-lg hover:bg-blue-700 transition-all">Authenticate Movement</button>
+                            <button onClick={executeCounterProcess} className="w-full py-9 bg-blue-600 text-white rounded-[3rem] font-black uppercase text-lg hover:bg-blue-700 transition-all">Submit Movement</button>
                         </div>
                     </div>
                 </div>
